@@ -1,11 +1,11 @@
-### Pacote Aventura Amazônia
-* Duração: 7 dias e 6 noites.
-* Atividades: Focagem noturna de jacarés, caminhada na selva, visita a comunidades ribeirinhas.
-* Política de cancelamento: Reembolso de 80% com 30 dias de antecedência.
-* Preço: R$ 4.500,00 por pessoa.
+### Amazon Adventure Package
+* Duration: 7 days and 6 nights.
+* Activities: Nighttime caiman spotting, jungle trekking, visits to riverside communities.
+* Cancellation policy: 80% refund with 30 days’ notice.
+* Price: R$ 4,500.00 per person.
 
-### Pacote Tesouros do Egito
-* Duração: 10 dias e 9 noites.
-* Atividades: Visita às pirâmides de Gizé, cruzeiro no Nilo, tour pelo Museu do Cairo.
-* Política de cancelamento: Reembolso de 50% com 30 dias de antecedência.
-* Preço: R$ 12.800,00 por pessoa.
+### Treasures of Egypt Package
+* Duration: 10 days and 9 nights.
+* Activities: Visit to the Giza pyramids, Nile cruise, tour of the Cairo Museum.
+* Cancellation policy: 50% refund with 30 days’ notice.
+* Price: R$ 12,800.00 per person.

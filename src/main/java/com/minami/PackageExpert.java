@@ -4,8 +4,9 @@ import dev.langchain4j.service.MemoryId;
 import dev.langchain4j.service.SystemMessage;
 import dev.langchain4j.service.UserMessage;
 import io.quarkiverse.langchain4j.RegisterAiService;
+import io.quarkiverse.langchain4j.mcp.runtime.McpToolBox;
 
-@RegisterAiService(tools = BookingService.class)
+@RegisterAiService
 public interface PackageExpert {
 
     @SystemMessage("""
@@ -16,5 +17,6 @@ public interface PackageExpert {
             If the answer to a question is not in the documents, you should respond politely:
             'Sorry, but I don't have information about that. Can I help you with anything else about our packages?'
     """)
+    @McpToolBox("booking-server")
     String chat(@MemoryId String memoryId, @UserMessage String userMessage);
 }
